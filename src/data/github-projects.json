@@ -5,7 +5,7 @@
     "mode": "manual-priority-then-auto-score",
     "defaultPriority": 0
   },
-  "generatedAt": "2026-11-27T15:55:34.031Z",
+  "generatedAt": "2026-11-28T14:51:45.661Z",
   "projects": [
     {
       "id": 1272167563,
@@ -59,8 +59,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 10,
-      "automatic_score": 1746,
-      "rank_score": 101746
+      "automatic_score": 1745,
+      "rank_score": 101745
     },
     {
       "id": 1085319587,
@@ -99,8 +99,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 8,
-      "automatic_score": 2904,
-      "rank_score": 82904
+      "automatic_score": 2903,
+      "rank_score": 82903
     },
     {
       "id": 1107030160,
@@ -139,8 +139,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 8,
-      "automatic_score": 1274,
-      "rank_score": 81274
+      "automatic_score": 1273,
+      "rank_score": 81273
     },
     {
       "id": 1121998516,
@@ -169,8 +169,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 7,
-      "automatic_score": 620,
-      "rank_score": 70620
+      "automatic_score": 619,
+      "rank_score": 70619
     },
     {
       "id": 1085573478,
@@ -194,8 +194,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 6,
-      "automatic_score": 760,
-      "rank_score": 60760
+      "automatic_score": 759,
+      "rank_score": 60759
     },
     {
       "id": 1116461274,
@@ -244,8 +244,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 5078,
-      "rank_score": 5078
+      "automatic_score": 5077,
+      "rank_score": 5077
     },
     {
       "id": 1133772095,
@@ -269,8 +269,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 5048,
-      "rank_score": 5048
+      "automatic_score": 5047,
+      "rank_score": 5047
     },
     {
       "id": 1085577458,
@@ -294,8 +294,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 2343,
-      "rank_score": 2343
+      "automatic_score": 2342,
+      "rank_score": 2342
     },
     {
       "id": 1136520141,
@@ -306,8 +306,8 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "size": 897,
-      "pushed_at": "2026-11-26T16:08:31Z",
+      "size": 899,
+      "pushed_at": "2026-11-27T15:55:38Z",
       "updated_at": "2026-11-12T15:25:19Z",
       "languages": [
         {
@@ -329,8 +329,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 1347,
-      "rank_score": 1347
+      "automatic_score": 1349,
+      "rank_score": 1349
     },
     {
       "id": 1473447805,
@@ -341,34 +341,39 @@
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "size": 177,
-      "pushed_at": "2026-11-26T17:05:04Z",
+      "size": 318,
+      "pushed_at": "2026-11-27T21:53:54Z",
       "updated_at": "2026-11-26T17:05:10Z",
       "languages": [
         {
           "name": "Python",
-          "bytes": 472016,
-          "percentage": 47.5
-        },
-        {
-          "name": "CSS",
-          "bytes": 188460,
-          "percentage": 19
+          "bytes": 555333,
+          "percentage": 47
         },
         {
           "name": "JavaScript",
-          "bytes": 179573,
-          "percentage": 18.1
+          "bytes": 203992,
+          "percentage": 17.3
+        },
+        {
+          "name": "CSS",
+          "bytes": 195455,
+          "percentage": 16.6
         },
         {
           "name": "HTML",
-          "bytes": 130237,
-          "percentage": 13.1
+          "bytes": 129331,
+          "percentage": 11
+        },
+        {
+          "name": "PowerShell",
+          "bytes": 72790,
+          "percentage": 6.2
         },
         {
           "name": "PLpgSQL",
-          "bytes": 18640,
-          "percentage": 1.9
+          "bytes": 18829,
+          "percentage": 1.6
         },
         {
           "name": "Dockerfile",
@@ -378,14 +383,19 @@
         {
           "name": "Shell",
           "bytes": 1727,
-          "percentage": 0.2
+          "percentage": 0.1
+        },
+        {
+          "name": "Batchfile",
+          "bytes": 517,
+          "percentage": 0
         }
       ],
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 542,
-      "rank_score": 542
+      "automatic_score": 682,
+      "rank_score": 682
     },
     {
       "id": 1086367688,
@@ -419,8 +429,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 539,
-      "rank_score": 539
+      "automatic_score": 538,
+      "rank_score": 538
     },
     {
       "id": 1110872231,
@@ -449,8 +459,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 334,
-      "rank_score": 334
+      "automatic_score": 333,
+      "rank_score": 333
     },
     {
       "id": 1138655611,
@@ -474,8 +484,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 57,
-      "rank_score": 57
+      "automatic_score": 56,
+      "rank_score": 56
     },
     {
       "id": 1135010004,
@@ -493,8 +503,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 54,
-      "rank_score": 54
+      "automatic_score": 53,
+      "rank_score": 53
     }
   ]
 }
