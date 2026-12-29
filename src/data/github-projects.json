@@ -5,7 +5,7 @@
     "mode": "manual-priority-then-auto-score",
     "defaultPriority": 0
   },
-  "generatedAt": "2026-12-28T15:17:21.903Z",
+  "generatedAt": "2026-12-29T14:20:58.114Z",
   "projects": [
     {
       "id": 1272167563,
@@ -59,8 +59,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 10,
-      "automatic_score": 1715,
-      "rank_score": 101715
+      "automatic_score": 1714,
+      "rank_score": 101714
     },
     {
       "id": 1085319587,
@@ -169,8 +169,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 7,
-      "automatic_score": 589,
-      "rank_score": 70589
+      "automatic_score": 588,
+      "rank_score": 70588
     },
     {
       "id": 1085573478,
@@ -269,8 +269,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 5017,
-      "rank_score": 5017
+      "automatic_score": 5016,
+      "rank_score": 5016
     },
     {
       "id": 1085577458,
@@ -306,8 +306,8 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "size": 934,
-      "pushed_at": "2026-12-27T12:27:38Z",
+      "size": 936,
+      "pushed_at": "2026-12-28T15:17:27Z",
       "updated_at": "2026-11-12T15:25:19Z",
       "languages": [
         {
@@ -329,8 +329,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 1354,
-      "rank_score": 1354
+      "automatic_score": 1355,
+      "rank_score": 1355
     },
     {
       "id": 1473447805,
@@ -394,8 +394,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 1086,
-      "rank_score": 1086
+      "automatic_score": 1085,
+      "rank_score": 1085
     },
     {
       "id": 1086367688,
@@ -429,8 +429,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 508,
-      "rank_score": 508
+      "automatic_score": 507,
+      "rank_score": 507
     },
     {
       "id": 1110872231,
@@ -459,8 +459,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 303,
-      "rank_score": 303
+      "automatic_score": 302,
+      "rank_score": 302
     },
     {
       "id": 1138655611,
@@ -484,8 +484,8 @@
       "topics": [],
       "fork": false,
       "manual_priority": 0,
-      "automatic_score": 26,
-      "rank_score": 26
+      "automatic_score": 25,
+      "rank_score": 25
     },
     {
       "id": 1135010004,
